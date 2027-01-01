@@ -1,49 +1,49 @@
 {
-  "check_time": "2027-01-01T00:05:43.735290+08:00",
+  "check_time": "2027-01-01T09:16:42.495264+08:00",
   "platforms": {
     "mac-arm64": {
-      "version": "9.0.2",
+      "version": "9.0.3",
       "platform": "macOS Apple Silicon",
       "platform_key": "mac-arm64",
       "source_url": "https://updates-mac-arm64.weights.com/latest-mac.yml",
       "download_param": "mac",
-      "release_date": "2026-12-31T06:58:58.931Z",
-      "download_path": "Replay-arm64-9.0.2.zip",
-      "full_download_url": "https://updates-mac-arm64.weights.com/Replay-arm64-9.0.2.zip",
-      "sha512": "w5rb2Tfc1tvxDByF..."
+      "release_date": "2026-12-31T22:28:39.100Z",
+      "download_path": "Replay-arm64-9.0.3.zip",
+      "full_download_url": "https://updates-mac-arm64.weights.com/Replay-arm64-9.0.3.zip",
+      "sha512": "YjXXhIQsPbfnZX2J..."
     },
     "mac-x64": {
-      "version": "9.0.2",
+      "version": "9.0.3",
       "platform": "macOS Intel",
       "platform_key": "mac-x64",
       "source_url": "https://updates-mac-x64.weights.com/latest-mac.yml",
       "download_param": "mac_x64",
-      "release_date": "2026-12-31T07:06:01.824Z",
-      "download_path": "Replay-x64-9.0.2.zip",
-      "full_download_url": "https://updates-mac-x64.weights.com/Replay-x64-9.0.2.zip",
-      "sha512": "CsHArIEU0rXPEyKs..."
+      "release_date": "2026-12-31T22:33:34.813Z",
+      "download_path": "Replay-x64-9.0.3.zip",
+      "full_download_url": "https://updates-mac-x64.weights.com/Replay-x64-9.0.3.zip",
+      "sha512": "nEZ9cU+1nhdZVbyF..."
     },
     "windows": {
-      "version": "9.0.2",
+      "version": "9.0.3",
       "platform": "Windows",
       "platform_key": "windows",
       "source_url": "https://updates-windows.weights.com/latest.yml",
       "download_param": "windows",
-      "release_date": "2026-12-31T06:57:08.758Z",
-      "download_path": "Replay-9.0.2-installer.exe",
-      "full_download_url": "https://updates-windows.weights.com/Replay-9.0.2-installer.exe",
-      "sha512": "RassIpsmLOg7a2eq..."
+      "release_date": "2026-12-31T22:27:31.488Z",
+      "download_path": "Replay-9.0.3-installer.exe",
+      "full_download_url": "https://updates-windows.weights.com/Replay-9.0.3-installer.exe",
+      "sha512": "9RpsmE/WW95oUYE3..."
     },
     "linux": {
-      "version": "9.0.2",
+      "version": "9.0.3",
       "platform": "Linux",
       "platform_key": "linux",
       "source_url": "https://updates-linux.weights.com/latest-linux.yml",
       "download_param": "linux",
-      "release_date": "2026-12-31T06:56:24.281Z",
-      "download_path": "Replay-9.0.2.deb",
-      "full_download_url": "https://updates-linux.weights.com/Replay-9.0.2.deb",
-      "sha512": "llffbFhJbWaQp5Yu..."
+      "release_date": "2026-12-31T22:26:24.016Z",
+      "download_path": "Replay-9.0.3.deb",
+      "full_download_url": "https://updates-linux.weights.com/Replay-9.0.3.deb",
+      "sha512": "vtTF/g8hfYTf+vFo..."
     }
   }
 }
